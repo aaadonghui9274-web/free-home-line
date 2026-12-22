@@ -1,0 +1,1 @@
+{"name":"carter-notes","version":"1.0.0","private":true,"main":"relay-entry/index.js","scripts":{"start":"node relay-entry/index.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"}}
