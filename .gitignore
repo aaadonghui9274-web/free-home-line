@@ -13,3 +13,5 @@ __pycache__/
 
 # node
 node_modules/
+.prisma-composer/
+.alchemy/
